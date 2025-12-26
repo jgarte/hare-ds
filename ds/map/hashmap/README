@@ -1,0 +1,5 @@
+hashmap: generic hashmap
+
+This module provides a simple implementation of a hashmap from []u8 to *opaque.
+The hash algorithm and fallback collision resolution strategy are both
+configurable.
